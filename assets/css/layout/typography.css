@@ -1,0 +1,32 @@
+/* Roboto */
+/* @font-face {
+  font-family: bolota;
+  src: url("../../fonts/bolota-bold.ttf");
+  font-style: normal;
+  font-display: swap;
+}
+.roboto-b {
+  font-family: Roboto;
+  font-size: clamp(2rem, 4vw, 4rem);
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  text-transform: uppercase;
+} */
+
+/* If it's from a cdn google font */
+/* Bolota */
+/* .bolota-96 {
+  font-family: Bolota;
+  font-size: clamp(3.3rem, 7vw, 6rem);
+  font-style: normal;
+  font-weight: 240;
+  line-height: normal;
+} */
+
+/* Default body font */
+body {
+  /* font-family: Roboto; */
+  color: var(--color-white);
+  background-color: var(--color-black);
+}

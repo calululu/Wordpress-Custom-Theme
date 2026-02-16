@@ -1,0 +1,21 @@
+.pct_btn {
+  display: inline-grid;
+  place-items: center;
+}
+
+.pct_btn--1 {
+  background-color: var(--color-black);
+  color: var(--color-white);
+}
+.pct_btn--1:hover {
+  background-color: var(--color-white);
+  color: var(--color-black);
+}
+.pct_btn--2 {
+  background-color: var(--color-white);
+  color: var(--color-black);
+}
+.pct_btn--2:hover {
+  background-color: var(--color-black);
+  color: var(--color-white);
+}

@@ -1,0 +1,9 @@
+:root {
+  /* Colors */
+  --color-white: #ffffff;
+  --color-black: #ffffff;
+
+  /* extras */
+  --margin-x: 5rem;
+  --margin-x-mobile: 1.5rem;
+}

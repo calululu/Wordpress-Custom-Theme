@@ -1,0 +1,25 @@
+.text-center {
+  text-align: center;
+}
+
+.margin-x {
+  margin-left: var(--margin-x);
+  margin-right: var(--margin-x);
+}
+@media screen and (max-width: 1000px) {
+  .margin-x {
+    margin-left: var(--margin-x-mobile);
+    margin-right: var(--margin-x-mobile);
+  }
+}
+
+.padding-x {
+  padding-left: var(--margin-x);
+  padding-right: var(--margin-x);
+}
+@media screen and (max-width: 1000px) {
+  .padding-x {
+    padding-left: var(--margin-x-mobile);
+    padding-right: var(--margin-x-mobile);
+  }
+}

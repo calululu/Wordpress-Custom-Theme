@@ -1,0 +1,23 @@
+/*
+Theme Name: Palazzina Creativa Theme
+Author: Stagista
+Author URI: https://www.palazzinacreativa.it/
+Description: Everything starts here.
+Requires at least: 6.9
+Tested up to: 6.9.1
+Requires PHP: 8.4.3
+Version: 1.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: palazzinacreativatheme
+*/
+@import url("./assets/css/layout/normalization.css");
+@import url("./assets/css/layout/variables.css");
+@import url("./assets/css/layout/typography.css");
+@import url("./assets/css/layout/header.css");
+@import url("./assets/css/layout/footer.css");
+@import url("./assets/css/layout/utils.css");
+
+@import url("./assets/css/components/button.css");
+
+@import url("./assets/css/pages/contacts.css");
