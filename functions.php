@@ -1,6 +1,7 @@
 <?php
 
 require_once __DIR__ . "/functions/helpers.php";
+require_once __DIR__ . "/functions/utils.php";
 
 //-----------------------------------------------------------
 //-----------------------------------------------------------
@@ -29,6 +30,30 @@ function pct_add_js_scripts()
     $themeVersion,
     true
   );
+  wp_enqueue_script(
+    'pct-hamburger-btn-js',
+    get_theme_file_uri('assets/js/hamburger-btn.js'),
+    array(),
+    $themeVersion,
+    true
+  );
+  // if (is_page_template('pages/submenu-template.php')) {
+  //   // swiper.js
+  //   wp_enqueue_script(
+  //     'swiper-js',
+  //     "https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js",
+  //     array(),
+  //     $themeVersion,
+  //     true
+  //   );
+  //   wp_enqueue_script(
+  //     'pct-slider-js',
+  //     get_theme_file_uri('assets/js/block-slider.js'),
+  //     array('swiper-js'),
+  //     $themeVersion,
+  //     true
+  //   );
+  // }
 };
 add_action('wp_enqueue_scripts', 'pct_add_js_scripts');
 
@@ -187,3 +212,49 @@ register_nav_menus(
     'pct_menu' => esc_html__('Primary')
   )
 );
+
+//Attention, I'm using a hook to add a button to the walker class without creating a new class
+// extending the walker class
+// Walker class to modify the Header Mobile Menu to add a button
+// function pct_adds_btn_mobile_menu($item_output, $item)
+// {
+//   // Checks if has children
+//   if (in_array('menu-item-has-children', $item->classes)) {
+//     // Creates the button
+//     $bottone_toggle = '<button aria-expanded="false" class="menu-toggle-btn">⌄</button>';
+//     // Insert the button after </a>
+//     $item_output = str_replace('</a>', '</a>' . $bottone_toggle, $item_output);
+//   }
+//   return $item_output;
+// }
+// add_filter('walker_nav_menu_start_el', 'pct_adds_btn_mobile_menu', 10, 4);
+
+
+
+/*================================================
+ * New functionalities
+ *================================================*/
+// Edit excerpt length
+// function pct_edit_excerpt_length($length)
+// {
+//   return 20;
+// }
+// add_filter('excerpt_length', 'pct_edit_excerpt_length', 999);
+
+
+// // Add custom color in the WYSIWYG editor
+// function my_custom_tinymce_colors($init)
+// {
+//   $custom_colors = '
+//         "5794aa", "Blu Caremind",
+//     ';
+
+//   // Applica la nuova mappa dei colori
+//   $init['textcolor_map'] = '[' . $custom_colors . ']';
+
+//   // Forza il numero di righe nella griglia (es. 1 riga se hai pochi colori)
+//   $init['textcolor_rows'] = 1;
+
+//   return $init;
+// }
+// add_filter('tiny_mce_before_init', 'my_custom_tinymce_colors');
